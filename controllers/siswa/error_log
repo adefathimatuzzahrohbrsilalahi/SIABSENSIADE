@@ -1,0 +1,16 @@
+[01-Feb-2026 07:39:54 UTC] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home/informa9/adeslh.informatika23.com/controllers/siswa/siswa_update.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/controllers/siswa/siswa_update.php on line 64
+[01-Feb-2026 07:40:07 UTC] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home/informa9/adeslh.informatika23.com/controllers/siswa/siswa_update.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/controllers/siswa/siswa_update.php on line 64
+[01-Feb-2026 07:42:05 UTC] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home/informa9/adeslh.informatika23.com/controllers/siswa/siswa_update.php:60
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/controllers/siswa/siswa_update.php on line 60
+[01-Feb-2026 07:42:17 UTC] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home/informa9/adeslh.informatika23.com/controllers/siswa/siswa_update.php:60
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/controllers/siswa/siswa_update.php on line 60

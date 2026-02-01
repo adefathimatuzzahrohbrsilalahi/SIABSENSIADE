@@ -1,0 +1,30 @@
+[20-Jan-2026 02:28:39 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, object given in /home/informa9/adeslh.informatika23.com/controllers/auth/login.php on line 11
+[20-Jan-2026 02:28:39 UTC] PHP Warning:  mysqli_error() expects parameter 1 to be mysqli, object given in /home/informa9/adeslh.informatika23.com/controllers/auth/login.php on line 14
+[20-Jan-2026 02:28:48 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, object given in /home/informa9/adeslh.informatika23.com/controllers/auth/login.php on line 11
+[20-Jan-2026 02:28:48 UTC] PHP Warning:  mysqli_error() expects parameter 1 to be mysqli, object given in /home/informa9/adeslh.informatika23.com/controllers/auth/login.php on line 14
+[20-Jan-2026 02:33:21 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/controllers/auth/login.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/controllers/auth/login.php on line 13
+[20-Jan-2026 02:33:26 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/controllers/auth/login.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/controllers/auth/login.php on line 13
+[20-Jan-2026 03:42:38 UTC] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/informa9/adeslh.informatika23.com/config/koneksi.php on line 2
+[20-Jan-2026 03:42:38 UTC] PHP Warning:  mysqli_query(): Couldn't fetch mysqli in /home/informa9/adeslh.informatika23.com/controllers/auth/login.php on line 11
+[20-Jan-2026 03:42:38 UTC] PHP Warning:  mysqli_error(): Couldn't fetch mysqli in /home/informa9/adeslh.informatika23.com/controllers/auth/login.php on line 14
+[20-Jan-2026 03:42:52 UTC] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/informa9/adeslh.informatika23.com/config/koneksi.php on line 2
+[20-Jan-2026 03:42:52 UTC] PHP Warning:  mysqli_query(): Couldn't fetch mysqli in /home/informa9/adeslh.informatika23.com/controllers/auth/login.php on line 11
+[20-Jan-2026 03:42:52 UTC] PHP Warning:  mysqli_error(): Couldn't fetch mysqli in /home/informa9/adeslh.informatika23.com/controllers/auth/login.php on line 14
+[20-Jan-2026 03:45:32 UTC] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/informa9/adeslh.informatika23.com/config/koneksi.php on line 2
+[20-Jan-2026 03:45:32 UTC] PHP Warning:  mysqli_query(): Couldn't fetch mysqli in /home/informa9/adeslh.informatika23.com/controllers/auth/login.php on line 11
+[20-Jan-2026 03:45:32 UTC] PHP Warning:  mysqli_error(): Couldn't fetch mysqli in /home/informa9/adeslh.informatika23.com/controllers/auth/login.php on line 14
+[20-Jan-2026 03:49:51 UTC] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/informa9/adeslh.informatika23.com/config/koneksi.php on line 2
+[20-Jan-2026 03:49:51 UTC] PHP Warning:  mysqli_query(): Couldn't fetch mysqli in /home/informa9/adeslh.informatika23.com/controllers/auth/login.php on line 24
+[20-Jan-2026 03:49:51 UTC] PHP Warning:  mysqli_error(): Couldn't fetch mysqli in /home/informa9/adeslh.informatika23.com/controllers/auth/login.php on line 28
+[20-Jan-2026 03:49:51 UTC] PHP Warning:  mysqli_error(): Couldn't fetch mysqli in /home/informa9/adeslh.informatika23.com/controllers/auth/login.php on line 30
+[20-Jan-2026 03:51:29 UTC] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/informa9/adeslh.informatika23.com/config/koneksi.php on line 2
+[20-Jan-2026 03:54:36 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/informa9/adeslh.informatika23.com/controllers/auth/login.php on line 36
+[20-Jan-2026 03:54:36 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/informa9/adeslh.informatika23.com/controllers/auth/login.php:13) in /home/informa9/adeslh.informatika23.com/controllers/auth/login.php on line 41
+[20-Jan-2026 03:54:43 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/informa9/adeslh.informatika23.com/controllers/auth/login.php on line 36
+[20-Jan-2026 03:54:43 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/informa9/adeslh.informatika23.com/controllers/auth/login.php:13) in /home/informa9/adeslh.informatika23.com/controllers/auth/login.php on line 41

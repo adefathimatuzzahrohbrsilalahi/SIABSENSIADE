@@ -45,21 +45,43 @@ include "layouts/navbar.php";
 
                 <div class="section-title">Tambah Siswa</div>
 
+               <!-- Ubah form menjadi -->
                 <form action="../controllers/siswa/siswa_add.php" method="POST">
 
                     <div class="mb-3">
                         <label class="form-label">NIS</label>
-                        <input type="text" class="form-control" placeholder="Masukkan NIS" name="nis">
+                        <input type="text" class="form-control" placeholder="Masukkan NIS" name="nis" required>
                     </div>
 
                     <div class="mb-3">
                         <label class="form-label">Nama Lengkap</label>
-                        <input type="text" class="form-control" placeholder="Masukkan Nama Siswa" name="nama_lengkap">
+                        <input type="text" class="form-control" placeholder="Masukkan Nama Siswa" name="nama_lengkap" required>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Jenis Kelamin</label>
+                            <select class="form-select" name="jenis_kelamin" required>
+                                <option value="" selected disabled>Pilih Jenis Kelamin</option>
+                                <option value="Laki-laki">Laki-laki</option>
+                                <option value="Perempuan">Perempuan</option>
+                            </select>
+                        </div>
+                        
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Tanggal Lahir</label>
+                            <input type="date" class="form-control" name="tanggal_lahir" required>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Alamat</label>
+                        <textarea class="form-control" name="alamat" rows="3" placeholder="Masukkan alamat lengkap" required></textarea>
                     </div>
 
                     <div class="mb-3">
                         <label class="form-label">Kelas</label>
-                        <select class="form-select" name="id_kelas">
+                        <select class="form-select" name="id_kelas" required>
                             <option selected disabled>Pilih kelas...</option>
                             <?php foreach ($dataKelas as $kelas): ?>
                                 <option value="<?= $kelas['id_kelas'] ?>"><?= $kelas['nama_kelas'] ?></option>

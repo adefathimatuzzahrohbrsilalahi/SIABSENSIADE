@@ -1,0 +1,11 @@
+[08-Jan-2026 05:29:27 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/informa9/adeslh.informatika23.com/controllers/absensi/absensi_take.php:19) in /home/informa9/adeslh.informatika23.com/controllers/absensi/absensi_take.php on line 33
+[13-Jan-2026 03:38:31 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/informa9/adeslh.informatika23.com/controllers/absensi/absensi_take.php on line 25
+[13-Jan-2026 03:38:31 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/informa9/adeslh.informatika23.com/controllers/absensi/absensi_take.php on line 25
+[13-Jan-2026 03:38:31 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/informa9/adeslh.informatika23.com/controllers/absensi/absensi_take.php on line 25
+[13-Jan-2026 03:38:31 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/informa9/adeslh.informatika23.com/controllers/absensi/absensi_take.php on line 25
+[13-Jan-2026 03:38:31 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/informa9/adeslh.informatika23.com/controllers/absensi/absensi_take.php on line 25
+[13-Jan-2026 03:38:46 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/informa9/adeslh.informatika23.com/controllers/absensi/absensi_take.php on line 25
+[13-Jan-2026 03:38:46 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/informa9/adeslh.informatika23.com/controllers/absensi/absensi_take.php on line 25
+[13-Jan-2026 03:38:46 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/informa9/adeslh.informatika23.com/controllers/absensi/absensi_take.php on line 25
+[13-Jan-2026 03:38:46 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/informa9/adeslh.informatika23.com/controllers/absensi/absensi_take.php on line 25
+[13-Jan-2026 03:38:46 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/informa9/adeslh.informatika23.com/controllers/absensi/absensi_take.php on line 25

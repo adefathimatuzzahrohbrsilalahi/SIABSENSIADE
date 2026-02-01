@@ -1,0 +1,377 @@
+[13-Jan-2026 03:32:08 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, bool given in /home/informa9/adeslh.informatika23.com/views/absensi_take.php on line 18
+[13-Jan-2026 03:32:08 UTC] PHP Warning:  count(): Parameter must be an array or an object that implements Countable in /home/informa9/adeslh.informatika23.com/views/absensi_take.php on line 37
+[20-Jan-2026 02:35:44 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/informa9/adeslh.informatika23.com/views/dashboard.php on line 8
+[20-Jan-2026 02:35:44 UTC] PHP Warning:  mysqli_fetch_all() expects parameter 1 to be mysqli_result, null given in /home/informa9/adeslh.informatika23.com/views/dashboard.php on line 9
+[20-Jan-2026 02:35:44 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/informa9/adeslh.informatika23.com/views/dashboard.php on line 10
+[20-Jan-2026 02:35:44 UTC] PHP Warning:  mysqli_fetch_all() expects parameter 1 to be mysqli_result, null given in /home/informa9/adeslh.informatika23.com/views/dashboard.php on line 11
+[20-Jan-2026 02:35:44 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/informa9/adeslh.informatika23.com/views/dashboard.php on line 12
+[20-Jan-2026 02:35:44 UTC] PHP Warning:  mysqli_fetch_all() expects parameter 1 to be mysqli_result, null given in /home/informa9/adeslh.informatika23.com/views/dashboard.php on line 13
+[20-Jan-2026 02:36:12 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/informa9/adeslh.informatika23.com/views/dashboard.php on line 8
+[20-Jan-2026 02:36:12 UTC] PHP Warning:  mysqli_fetch_all() expects parameter 1 to be mysqli_result, null given in /home/informa9/adeslh.informatika23.com/views/dashboard.php on line 9
+[20-Jan-2026 02:36:12 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/informa9/adeslh.informatika23.com/views/dashboard.php on line 10
+[20-Jan-2026 02:36:12 UTC] PHP Warning:  mysqli_fetch_all() expects parameter 1 to be mysqli_result, null given in /home/informa9/adeslh.informatika23.com/views/dashboard.php on line 11
+[20-Jan-2026 02:36:12 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/informa9/adeslh.informatika23.com/views/dashboard.php on line 12
+[20-Jan-2026 02:36:12 UTC] PHP Warning:  mysqli_fetch_all() expects parameter 1 to be mysqli_result, null given in /home/informa9/adeslh.informatika23.com/views/dashboard.php on line 13
+[20-Jan-2026 02:39:00 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/informa9/adeslh.informatika23.com/views/dashboard.php on line 8
+[20-Jan-2026 02:39:00 UTC] PHP Warning:  mysqli_fetch_all() expects parameter 1 to be mysqli_result, null given in /home/informa9/adeslh.informatika23.com/views/dashboard.php on line 9
+[20-Jan-2026 02:39:00 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/informa9/adeslh.informatika23.com/views/dashboard.php on line 10
+[20-Jan-2026 02:39:00 UTC] PHP Warning:  mysqli_fetch_all() expects parameter 1 to be mysqli_result, null given in /home/informa9/adeslh.informatika23.com/views/dashboard.php on line 11
+[20-Jan-2026 02:39:00 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/informa9/adeslh.informatika23.com/views/dashboard.php on line 12
+[20-Jan-2026 02:39:00 UTC] PHP Warning:  mysqli_fetch_all() expects parameter 1 to be mysqli_result, null given in /home/informa9/adeslh.informatika23.com/views/dashboard.php on line 13
+[20-Jan-2026 02:39:02 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 26
+[20-Jan-2026 02:39:02 UTC] PHP Warning:  mysqli_fetch_all() expects parameter 1 to be mysqli_result, null given in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 32
+[20-Jan-2026 02:39:02 UTC] PHP Warning:  count(): Parameter must be an array or an object that implements Countable in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 166
+[20-Jan-2026 02:39:08 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/informa9/adeslh.informatika23.com/views/absensi_take.php on line 10
+[20-Jan-2026 02:39:08 UTC] PHP Warning:  mysqli_fetch_all() expects parameter 1 to be mysqli_result, null given in /home/informa9/adeslh.informatika23.com/views/absensi_take.php on line 16
+[20-Jan-2026 02:39:08 UTC] PHP Warning:  Invalid argument supplied for foreach() in /home/informa9/adeslh.informatika23.com/views/absensi_take.php on line 153
+[20-Jan-2026 02:39:11 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 26
+[20-Jan-2026 02:39:11 UTC] PHP Warning:  mysqli_fetch_all() expects parameter 1 to be mysqli_result, null given in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 32
+[20-Jan-2026 02:39:11 UTC] PHP Warning:  count(): Parameter must be an array or an object that implements Countable in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 166
+[20-Jan-2026 02:42:31 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 26
+[20-Jan-2026 02:42:31 UTC] PHP Warning:  mysqli_fetch_all() expects parameter 1 to be mysqli_result, null given in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 32
+[20-Jan-2026 02:42:31 UTC] PHP Warning:  count(): Parameter must be an array or an object that implements Countable in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 166
+[20-Jan-2026 02:42:32 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 26
+[20-Jan-2026 02:42:32 UTC] PHP Warning:  mysqli_fetch_all() expects parameter 1 to be mysqli_result, null given in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 32
+[20-Jan-2026 02:42:32 UTC] PHP Warning:  count(): Parameter must be an array or an object that implements Countable in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 166
+[20-Jan-2026 02:42:34 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 26
+[20-Jan-2026 02:42:34 UTC] PHP Warning:  mysqli_fetch_all() expects parameter 1 to be mysqli_result, null given in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 32
+[20-Jan-2026 02:42:34 UTC] PHP Warning:  count(): Parameter must be an array or an object that implements Countable in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 166
+[20-Jan-2026 02:42:35 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 26
+[20-Jan-2026 02:42:35 UTC] PHP Warning:  mysqli_fetch_all() expects parameter 1 to be mysqli_result, null given in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 32
+[20-Jan-2026 02:42:35 UTC] PHP Warning:  count(): Parameter must be an array or an object that implements Countable in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 166
+[20-Jan-2026 02:42:40 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 26
+[20-Jan-2026 02:42:40 UTC] PHP Warning:  mysqli_fetch_all() expects parameter 1 to be mysqli_result, null given in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 32
+[20-Jan-2026 02:42:40 UTC] PHP Warning:  count(): Parameter must be an array or an object that implements Countable in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 166
+[20-Jan-2026 02:42:41 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/informa9/adeslh.informatika23.com/views/dashboard.php on line 8
+[20-Jan-2026 02:42:41 UTC] PHP Warning:  mysqli_fetch_all() expects parameter 1 to be mysqli_result, null given in /home/informa9/adeslh.informatika23.com/views/dashboard.php on line 9
+[20-Jan-2026 02:42:41 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/informa9/adeslh.informatika23.com/views/dashboard.php on line 10
+[20-Jan-2026 02:42:41 UTC] PHP Warning:  mysqli_fetch_all() expects parameter 1 to be mysqli_result, null given in /home/informa9/adeslh.informatika23.com/views/dashboard.php on line 11
+[20-Jan-2026 02:42:41 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/informa9/adeslh.informatika23.com/views/dashboard.php on line 12
+[20-Jan-2026 02:42:41 UTC] PHP Warning:  mysqli_fetch_all() expects parameter 1 to be mysqli_result, null given in /home/informa9/adeslh.informatika23.com/views/dashboard.php on line 13
+[20-Jan-2026 02:51:43 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 26
+[20-Jan-2026 02:51:43 UTC] PHP Warning:  mysqli_fetch_all() expects parameter 1 to be mysqli_result, null given in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 32
+[20-Jan-2026 02:51:43 UTC] PHP Warning:  count(): Parameter must be an array or an object that implements Countable in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 166
+[20-Jan-2026 02:51:51 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 26
+[20-Jan-2026 02:51:51 UTC] PHP Warning:  mysqli_fetch_all() expects parameter 1 to be mysqli_result, null given in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 32
+[20-Jan-2026 02:51:51 UTC] PHP Warning:  count(): Parameter must be an array or an object that implements Countable in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 166
+[20-Jan-2026 02:55:40 UTC] PHP Warning:  require(../config/koneksi_pdo.php): failed to open stream: No such file or directory in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 9
+[20-Jan-2026 02:55:40 UTC] PHP Warning:  require(../config/koneksi_pdo.php): failed to open stream: No such file or directory in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 9
+[20-Jan-2026 02:55:40 UTC] PHP Fatal error:  require(): Failed opening required '../config/koneksi_pdo.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 9
+[20-Jan-2026 02:55:42 UTC] PHP Warning:  require(../config/koneksi_pdo.php): failed to open stream: No such file or directory in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 9
+[20-Jan-2026 02:55:42 UTC] PHP Warning:  require(../config/koneksi_pdo.php): failed to open stream: No such file or directory in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 9
+[20-Jan-2026 02:55:42 UTC] PHP Fatal error:  require(): Failed opening required '../config/koneksi_pdo.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 9
+[20-Jan-2026 02:55:43 UTC] PHP Warning:  require(../config/koneksi_pdo.php): failed to open stream: No such file or directory in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 9
+[20-Jan-2026 02:55:43 UTC] PHP Warning:  require(../config/koneksi_pdo.php): failed to open stream: No such file or directory in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 9
+[20-Jan-2026 02:55:43 UTC] PHP Fatal error:  require(): Failed opening required '../config/koneksi_pdo.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 9
+[20-Jan-2026 02:58:53 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 02:58:54 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 02:58:55 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 02:58:56 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 02:58:56 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 02:58:56 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 02:58:57 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 02:58:57 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 02:58:57 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:06:49 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:06:50 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:48 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:49 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:49 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:50 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:50 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:50 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:50 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:50 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:50 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:51 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:51 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:51 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:51 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:51 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:51 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:52 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:52 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:52 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:52 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:52 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:53 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:53 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:53 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:53 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:53 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:53 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:54 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:54 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:54 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:54 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:54 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:54 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:55 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:55 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:55 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:55 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:55 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:55 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:11:56 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:15:57 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:15:58 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:15:59 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:15:59 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:15:59 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:16:00 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:16:00 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:16:00 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:16:00 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:16:00 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 30
+[20-Jan-2026 03:19:58 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 31
+[20-Jan-2026 03:19:59 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 31
+[20-Jan-2026 03:20:00 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 31
+[20-Jan-2026 03:20:01 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/absensi_take.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/absensi_take.php on line 11
+[20-Jan-2026 03:20:02 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 31
+[20-Jan-2026 03:20:06 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 31
+[20-Jan-2026 03:20:11 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/absensi_take.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/absensi_take.php on line 11
+[20-Jan-2026 03:21:50 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 31
+[20-Jan-2026 03:21:55 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 31
+[20-Jan-2026 03:25:30 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 31
+[20-Jan-2026 03:25:32 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 31
+[20-Jan-2026 03:25:33 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 31
+[20-Jan-2026 03:25:33 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 31
+[20-Jan-2026 03:25:33 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 31
+[20-Jan-2026 03:25:34 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 31
+[20-Jan-2026 03:25:34 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 31
+[20-Jan-2026 03:25:34 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 31
+[20-Jan-2026 03:25:48 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/informa9/adeslh.informatika23.com/views/siswa_list.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/informa9/adeslh.informatika23.com/views/siswa_list.php on line 31
